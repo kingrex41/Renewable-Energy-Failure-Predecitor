@@ -1,0 +1,2 @@
+# Renewable Energy Failure Predecitor
+This project is a machine learning project that aims to improve the reliability and efficiency of wind turbine operations through predictive maintenance. Using data collected from wind turbines and environmental factors, this project builds and evaluates information to predict failures before they occur. Identifying failures before they happen allows proactive repairs which can reduce maintenance costs.
